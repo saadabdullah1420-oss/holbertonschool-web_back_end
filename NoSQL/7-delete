@@ -1,0 +1,2 @@
+// Delete all schools named Holberton school
+db.school.deleteMany({ name: "Holberton school" })
